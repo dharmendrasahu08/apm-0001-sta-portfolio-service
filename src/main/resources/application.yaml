@@ -3,4 +3,11 @@ server:
 spring:
   application:
     name: portfolio-service
+eureka:
+  client:
+    fetch-registry: true
+    service-url:
+      defaultZone: ${EUREKA_URI:http://localhost:8761/eureka}
+  instance:
+    prefer-ip-address: true
 
