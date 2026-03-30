@@ -1,6 +1,14 @@
 server:
   port: 8101
 spring:
+  mvc:
+    apiversion:
+      use:
+        path-segment: 0
+        #query-parameter: version
+        #header: X-API-VERSION
+        #media-type-parameter[application/json]: version
+          
   application:
     name: portfolio-service
 eureka:
